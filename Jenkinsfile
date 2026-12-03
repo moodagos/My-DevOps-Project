@@ -34,7 +34,7 @@ pipeline {
                     deleteDir()
 
                     git branch: 'main',
-                        url: 'https://github.com/Urmilaa/DevSecOp-CI-CD-project.git'
+                        url: 'https://github.com/moodagos/My-DevOps-Project.git'
                 }
             }
         }
