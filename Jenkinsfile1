@@ -6,7 +6,7 @@ pipeline {
     } */
 
     environment {
-        IMAGE_NAME   = "urmidevops/node-app-1.0"
+        IMAGE_NAME   = "moodagos/node-app-1.0"
         IMAGE_TAG    = "${BUILD_NUMBER}"
 
         CLUSTER_NAME = "demo-eks-cluster"
